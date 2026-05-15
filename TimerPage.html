@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowstate - Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="dot-grid"></div>
+  <nav>
+    <div class="ourlogo" style="display:flex;align-items:center;gap:12px;">
+      <a href="index.html">
+        <img src="FlowstateLogo.svg" alt="LOGO"> 
+      </a>
+    </div>
+    <div class="options">
+      <a href="index.html" class="btn">My Courses</a>
+      <a href="FriendsPage.html" class="btn">Friends</a>
+      <a href="LearnPage.html" class="btn">Learn to Learn</a>
+      <a href="LoginPage.html" class="btn">Login</a>
+    </div>
+  </nav>
+
+  <div class="timer-page">
+    <div class="Timer">
+      <div class="ring-wrapper">
+        <svg class="progress-ring" viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#64c8ff"/>
+              <stop offset="100%" style="stop-color:#5de8b0"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="120" cy="120" r="100"/>
+          <circle class="ring-fill" id="progressRing" cx="120" cy="120" r="100"/>
+        </svg>
+        <div class="timer-inner">
+          <div class="timer-label">Study Time</div>
+          <div id="timer">60:00</div>
+          <div id="message"></div>
+        </div>
+      </div>
+    </div>
+    <button id="startBtn">Start Session</button>
+
+    <div class ="backButton">
+      <a href="index.html" class="backButtonStyle">Go Home</a>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

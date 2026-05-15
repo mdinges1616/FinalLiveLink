@@ -1,0 +1,65 @@
+Below are all of the sources we have cited this semester so far:
+
+PQ3:
+We used the generative function of figma to help with the design aspect of our website. We
+had this function come up with some ideas as to how to include the friends functionality.
+We changed the way that the summary statistics are presented in this section.
+
+PQ4:
+
+Creating a sticky nav bar:
+One of the main aspects of our current website is the static nav bar that is present throughout all
+of the pages. In order to create this navbar I watched a youtube video which walked through the
+creation of a similar bar. While this youtube video helped guide me through the production of
+this navbar all of the concepts used are ones that we have learned in class including anchor
+tags. I have attached the video that I used to help guide me through the navigation bar build.
+Overall, their nav bar differed in a few main ways stylistically. For example, their bar did not take
+up the full width of the page and instead just covered a middle section. I changed that to make it
+feel more cohesive with the rest of the website. I also changed a lot of the colors and other
+stylistic aspects of their nav bar to match our own goals
+https://www.youtube.com/watch?v=1po-kWbcWRA
+
+Converting seconds into minutes and seconds:
+Another aspect that I used outside sources to help create was the formatting of our timer. On
+the timer page, the time left is displayed as (minutes/seconds). In order to find ways to format
+this I did some research online and found the following website detailing a way to do this in
+javascript.
+https://gomakethings.com/how-to-convert-seconds-to-minutes-and-hours-with-vanilla-js/
+I used a very similar way, following their lead. One thing that I did end up changing was I
+removed hours from our output and just kept it to minutes.
+
+Column:
+I also was having a hard time finding out how to make my continue button come under the timer
+and warning message. To fix this I searched up ways to make this happen and found the css
+function flex-direction: column.
+I got this advice using the built in AI overview in google
+
+Timer functionality:
+As you know, I also used your code to help me create the countdown on the timer page.
+
+
+PQ5: 
+
+I used AI to help me with the syntax of several operations for the CSS
+code including warning and popup stuff. I also used AI to create some logo
+examples, which inspired the final design.
+
+PQ7:
+
+In this final PQ I used external sources in two main ways:
+
+https://www.youtube.com/watch?v=EaWj2AWI5Es
+
+I watched the above youtube video to help give me a better understanding of the grid layout in css.
+I was having a hard time centering the grid so this video showed some relevant grid attributes to help organize
+your grids.
+
+I also used AI to help me format original citations in APA. As I was moving these citations to overleaf
+I did that manually and made sure to check all the information
+
+I was also having a hard time centering the stats cards below the class buttons so I searched 
+up ways to center the objects in the middle of the page. I got advice from google AI overview around 
+centering flex items using justify-content: center, something that I already knew but just forgot 
+to try for some reason.
+
+

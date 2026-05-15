@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowstate - Add Friend</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="dot-grid"></div>
+  <nav>
+    <div class="ourlogo" style="display:flex;align-items:center;gap:12px;">
+      <a href="index.html">
+        <img src="FlowstateLogo.svg" alt="LOGO"> 
+      </a>
+    </div>
+    <div class="options">
+      <a href="index.html" class="btn">My Courses</a>
+      <a href="FriendsPage.html" class="btn">Friends</a>
+      <a href="LearnPage.html" class="btn">Learn to Learn</a>
+      <a href="LoginPage.html" class="btn">Login</a>
+    </div>
+  </nav>
+
+  <div class="Message">
+    <h1 class="h1">Add a Friend</h1>
+    <span class="subtitle">Study together and stay accountable</span>
+
+    <div class="buttons" style="grid-template-columns: 1fr; max-width: 360px; margin-inline: auto;">
+      <input id="friendInput" placeholder="Enter friend's name">
+      <button onclick="addFriendAndGoBack()">Add Friend</button>
+    </div>
+
+    <div id="preview"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="friends.js"></script>
+</body>
+</html>
